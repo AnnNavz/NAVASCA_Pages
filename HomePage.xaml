@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NAVASCA.HomePage"
+             Shell.TitleColor="#C76B7A"
+             Title="More about Pigital">
+
+    <VerticalStackLayout Padding="40" BackgroundColor="#EDCED1">
+
+        <Frame CornerRadius="20" BorderColor="#cccccc"  BackgroundColor="White" HasShadow="True">
+
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+
+                <Label
+                        Text="More about Pigital!"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="24" 
+                        FontAttributes="Bold"
+                        Padding="20"
+                        HorizontalTextAlignment="Start"/>
+                <Label
+                        Text="Pigital app is your new, all-in-one assistant for running a successful business. It takes the guesswork out of daily tasks by letting you easily track your inventory, monitor growth, and manage schedules right from your phone."
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="12"
+                        HorizontalTextAlignment="Start"
+                        Padding="5"
+                    />
+                
+
+                <Image Source="flyout_design.png"
+                         VerticalOptions="End"
+                         HeightRequest="200"
+                         Aspect="AspectFill"
+                         Opacity="0.3"/>
+
+
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+
+</ContentPage>

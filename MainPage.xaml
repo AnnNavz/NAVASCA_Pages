@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NAVASCA.MainPage"
+             BackgroundColor="White"
+             Shell.TitleColor="#C76B7A"
+             Shell.BackgroundColor="#FFB5B5"
+             Title="Dashboard"
+             >
+
+    
+        <VerticalStackLayout
+            Padding="50, 50"
+            Spacing="25">
+            <Image
+                Source="logo.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                />
+
+            <Label
+                Text="Welcome to Pigital!"
+                TextColor="Black"
+                FontSize="24"
+                HorizontalTextAlignment="Center"
+                FontAttributes="Bold"
+                FontFamily="Poppins"
+                
+              
+                />
+
+            <Label
+                Text="Explore Pigital for new experiences!"
+                TextColor="Black"
+                FontSize="16"
+                HorizontalTextAlignment="Center"
+                FontFamily="Poppins"
+                />
+
+            <ImageButton
+                Source="next_button.png"
+                HeightRequest="50"
+                Clicked="ImageButton_Clicked"/>
+            
+            
+        </VerticalStackLayout>
+ 
+
+</ContentPage>

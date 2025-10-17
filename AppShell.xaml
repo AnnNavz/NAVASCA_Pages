@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="NAVASCA.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:NAVASCA"
+    Shell.FlyoutBehavior="Flyout"
+    Title="NAVASCA"
+    FlyoutBackgroundColor="#FFB5B5"
+    Shell.BackgroundColor="#FFB5B5"
+    Shell.TabBarBackgroundColor="White"
+    >
+
+    <FlyoutItem Title="Dashboard" Icon="home.png" >
+        <Tab Title="Home" Icon="home.png" >
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+        </Tab>
+        <Tab Title="Profile" Icon="account.png">
+            <ShellContent ContentTemplate="{DataTemplate local:AboutMe}" />
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Contact Details"  Icon="contact.png">
+        
+            <ShellContent ContentTemplate="{DataTemplate local:ContactPage}" />
+        
+    </FlyoutItem>
+
+    <Shell.FlyoutFooter>
+        <VerticalStackLayout>
+            <Image Source="flyout_design.png"></Image>
+        </VerticalStackLayout>
+    </Shell.FlyoutFooter>
+
+
+</Shell>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NAVASCA.ContactPage"
+             Shell.TitleColor="#C76B7A"
+             Title="Contact Details">
+
+    <VerticalStackLayout Padding="40" BackgroundColor="#EDCED1">
+
+        <Frame CornerRadius="20" BorderColor="#cccccc"  BackgroundColor="White" HasShadow="True">
+
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+
+                <Label
+                        Text="Contact Us!"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="24" 
+                        FontAttributes="Bold"
+                        Padding="20"
+                        HorizontalTextAlignment="Center"/>
+
+
+                <Image Source="contactpage.png"
+                       WidthRequest="300"
+                       />
+
+
+
+                <Label
+                        Text="Phone Number: 09627271449"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="12"
+                        HorizontalTextAlignment="Center"
+                        Padding="5"
+                    />
+
+
+
+                <Label
+                        Text="Gmail: css.annshirleynavasca@gmail.com"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="12"
+                        HorizontalTextAlignment="Center"
+                        Padding="5"
+                    />
+
+
+
+                <Label
+                        Text="Facebook: annshirleynavasca"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="12"
+                        HorizontalTextAlignment="Center"
+                        Padding="5"
+                    />
+                
+                
+
+
+                <Image Source="flyout_design.png"
+                         VerticalOptions="End"
+                         HeightRequest="200"
+                         Aspect="AspectFill"
+                         Opacity="0.3"/>
+
+
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+</ContentPage>

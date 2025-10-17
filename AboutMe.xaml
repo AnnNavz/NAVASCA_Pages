@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NAVASCA.AboutMe"
+             Shell.TitleColor="#C76B7A"
+             Shell.BackgroundColor="#FFB5B5"
+             BackgroundColor="White"
+             Title="About Me"
+             >
+
+    <VerticalStackLayout Padding="40" BackgroundColor="#EDCED1">
+
+        <Frame CornerRadius="20" BorderColor="#cccccc"  BackgroundColor="White" HasShadow="True">
+
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+                
+                <Label
+                        Text="Profile"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="24" 
+                        FontAttributes="Bold"
+                        Padding="10"
+                        HorizontalTextAlignment="Center"/>
+                <Label
+                        Text="A verified pigital account"
+                        TextColor="Black"
+                        FontFamily="Poppins"
+                        FontSize="12"
+                        HorizontalTextAlignment="Center"
+                        Padding="5"
+                    />
+                <Border
+                        WidthRequest="100"
+                        HeightRequest="100"
+                        Stroke="#DE6D75"
+                        StrokeThickness="2"
+                        
+                    >
+
+                    <Border.StrokeShape>
+                        <Ellipse/>
+                    </Border.StrokeShape>
+
+                    <Image  
+                        Source="me.jpg"
+                        Aspect="AspectFill"/>
+
+                    <Image.Clip>
+                        <EllipseGeometry
+                                    Center="50,50"
+                                    RadiusX="50"
+                                    RadiusY="50"/>
+                    </Image.Clip>
+                </Border>
+
+                <Label  Text="Navasca, Ann Shirley A."
+                        FontAttributes="Bold"
+                        FontSize="12"
+                        FontFamily="Poppins"
+                        TextColor="Black"
+                        HorizontalOptions="Center"/>
+
+                <Label Text="Developer"
+                        FontSize="11"
+                        TextColor="Gray"
+                        HorizontalOptions="Center"/>
+
+                <Label Text="School ID Number: 23-2003875"
+                        FontSize="11"
+                        TextColor="Black"
+                        HorizontalTextAlignment="Center"/>
+
+                <Image Source="flyout_design.png"
+                         VerticalOptions="End"
+                         HeightRequest="200"
+                         Aspect="AspectFill"
+                         Opacity="0.3"/>
+
+                
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+
+
+</ContentPage>
